@@ -1,0 +1,39 @@
+{
+  "name": "uc13_nodejs",
+  "version": "1.0.0",
+  "description": "Software em NodeJS para prática na UC 13 do curso Técnico em Informática no Senac Salto",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "setup": "node db/setup.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leorocco/UC13_NodeJS.git"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "express-handlebars",
+    "bootstrap",
+    "mysql",
+    "e-commerce"
+  ],
+  "author": "Leonardo Rocco",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/leorocco/UC13_NodeJS/issues"
+  },
+  "homepage": "https://github.com/leorocco/UC13_NodeJS#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bootstrap": "^5.3.6",
+    "bootstrap-icons": "^1.13.1",
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.2",
+    "express-session": "^1.18.2",
+    "mysql2": "^3.14.1"
+  }
+}
